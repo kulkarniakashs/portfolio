@@ -18,13 +18,13 @@ export default function Home() {
   return (
     <>
       <div className="min-h-screen bg-linear-to-b from-gray-50 via-white to-gray-100 text-gray-900">
-        <div className='relative h-screen'>
+        <div className='sm:relative sm:h-screen pt-4 sm:pt-0'>
         {/* NAVBAR */}
         <Navbar />
         {/* HERO */}
         <Hero />
         </div>
-        <main className="mt-20">
+        <main className="">
           {/* PROJECTS */}
           <Projects />
           <Skills />

@@ -1,7 +1,8 @@
 import { motion } from "framer-motion"
+import { FaGithub } from "react-icons/fa"
 export default function Hero() {
     return (
-        <header className="h-full flex flex-col justify-center">
+        <header className="pt-6 sm:pt-0 sm:h-full flex flex-col justify-center">
             <div className="flex gap-6 flex-col-reverse mx-auto px-6 md:max-w-6xl md:gap-12 md:flex-row items-center">
                 <motion.section
                     className="flex-1"
@@ -23,7 +24,7 @@ export default function Hero() {
 
                     <div className="mt-8 flex gap-4">
                         <a href="#projects" className="inline-flex items-center gap-2 px-5 py-3 bg-indigo-600 text-white rounded-lg shadow hover:scale-[1.02]">See Projects</a>
-                        <a href="/AkashKulkarni.pdf" download className="inline-flex items-center gap-2 px-5 py-3 border rounded-lg">Download Resume</a>
+                        <a target="_blank" href="https://github.com/kulkarniakashs"className="inline-flex items-center gap-2 px-5 py-3 border rounded-lg font-medium"> <FaGithub size={22}/> GitHub </a>
                     </div>
                 </motion.section>
 
@@ -33,7 +34,7 @@ export default function Hero() {
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 0.6 }}
                 >
-                    <div className="w-55 h-55 md:w-85 md:h-85 rounded-full overflow-hidden border-4 border-indigo-200 shadow-lg bg-white mx-auto">
+                    <div className="w-55 h-55 md:w-85 md:h-85 rounded-full overflow-hidden border-4 border-indigo-300 shadow-lg bg-white mx-auto">
                         <img src="/photo.jpg" alt="Profile Picture" className="w-full h-full object-cover" />
                     </div>
                 </motion.aside>

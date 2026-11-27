@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Akash Kulkarni",
-  description: "Full Stack Developer",
+  title: "Akash Kulkarni | Full Stack Developer",
+  description: "Full-Stack Developer building scalable web apps with Next.js, TypeScript, Spring Boot, and PostgreSQL. Explore my projects, architecture, and resume.",
 };
 
 export default function RootLayout({
