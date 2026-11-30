@@ -23,7 +23,7 @@ export default function Education() {
                                         <div className="font-semibold text-xl">{edu.title}</div>
                                         <div className="text-sm text-gray-500">{edu.inst}</div>
                                     </div>
-                                    <div className="text-sm text-slate-400">{edu.start + ' - ' + edu.end}</div>
+                                    <div className="hidden sm:block text-sm text-slate-400">{edu.start + ' - ' + edu.end}</div>
                                 </div>
                                 {edu.details && <p className="mt-2 text-slate-600 text-sm">{edu.details}</p>}
                             </div>
